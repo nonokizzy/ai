@@ -1,1 +1,1 @@
-# ai
+# mnq-scalpbot
